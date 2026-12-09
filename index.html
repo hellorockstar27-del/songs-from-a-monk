@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Books by Brian Joseph Rill · Songs from a Monk…, Homicidal Passionflowers, The Muse Letter &amp; more</title>
+<meta name="description" content="Books by Brian Joseph Rill: Songs from a Monk… (prose, poetry &amp; illustrations) and Homicidal Passionflowers (true crime). Read them free, tip if you like, or buy the print editions.">
+<meta property="og:title" content="Songs from a Monk… · Brian Joseph Rill">
+<meta property="og:description" content="Prose, poetry &amp; illustrations. Download the book (pay what you want) or order the print edition.">
+<meta property="og:image" content="img/cover-og.jpg">
+<style>
+  /* ---------- settings ---------- */
+  :root { --ink:#f2ede4; --muted:#a9a196; --bg:#0b0b0c; --card:#161618; --line:#2a2a2e; --sky:#c9dcf2; --gold:#d9b35b; }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin:0; background: var(--bg); color: var(--ink); font-family: "Avenir Next", "Helvetica Neue", Helvetica, Arial, sans-serif; line-height: 1.55; }
+  a { color: inherit; }
+  .script { font-family: "Snell Roundhand", "Savoye LET", "Apple Chancery", "Segoe Script", cursive; font-weight: 400; }
+  .serif { font-family: "Iowan Old Style", Palatino, Georgia, serif; }
+  main { max-width: 1040px; margin: 0 auto; padding: 0 22px; }
+
+  /* hero */
+  .hero { display:grid; grid-template-columns: minmax(240px, 380px) 1fr; gap: 48px; align-items:center; padding: 64px 0 40px; }
+  .cover { width:100%; height:auto; border-radius: 6px; box-shadow: 0 30px 80px rgba(0,0,0,.7), 0 0 0 1px #222; display:block; }
+  h1 { font-size: clamp(46px, 7vw, 76px); line-height: 1.05; margin: 0 0 6px; }
+  .sub { font-size: 20px; color: var(--muted); margin: 0 0 22px; }
+  .sub b { color: var(--ink); font-weight: 600; }
+  .blurb { font-size: 17px; max-width: 520px; margin: 0 0 28px; color: #d8d2c8; }
+  .ctas { display:flex; flex-wrap:wrap; gap: 12px; }
+  .btn { display:inline-flex; align-items:center; gap:10px; padding: 14px 22px; border-radius: 999px; font-weight: 600; font-size: 16px; text-decoration:none; cursor:pointer; border:0; font-family: inherit; }
+  .btn.primary { background: var(--ink); color: #111; }
+  .btn.primary:hover { background: #fff; }
+  .btn.ghost { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 1.5px #555; }
+  .btn.ghost:hover { box-shadow: inset 0 0 0 1.5px var(--ink); }
+  .btn.gold { background: var(--gold); color: #1a1406; }
+  .fine { font-size: 13px; color: var(--muted); margin-top: 12px; }
+
+  /* sections */
+  section { padding: 56px 0; border-top: 1px solid var(--line); }
+  h2 { font-size: 34px; margin: 0 0 6px; font-weight: 400; }
+  .lead { color: var(--muted); margin: 0 0 28px; }
+  .contents { display:grid; grid-template-columns: repeat(auto-fit, minmax(150px,1fr)); gap: 12px; }
+  .chap { background: var(--card); border:1px solid var(--line); border-radius: 12px; padding: 16px 18px; }
+  .chap .n { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+  .chap .t { font-size: 26px; }
+  .quote { margin: 36px auto 0; max-width: 640px; text-align:center; font-size: clamp(26px, 4vw, 38px); color: #e9e2d6; }
+  .quote small { display:block; font-family: "Avenir Next", sans-serif; font-size: 13px; color: var(--muted); letter-spacing:.1em; text-transform: uppercase; margin-top: 10px; }
+
+  /* gallery */
+  .gallery { display:grid; grid-template-columns: repeat(auto-fill, minmax(200px,1fr)); gap: 16px; }
+  .gallery button { padding:0; border:0; background:none; cursor: zoom-in; border-radius: 6px; overflow:hidden; box-shadow: 0 10px 30px rgba(0,0,0,.5), 0 0 0 1px #222; }
+  .gallery img { width:100%; display:block; aspect-ratio: 2/3; object-fit: cover; transition: transform .25s; }
+  .gallery button:hover img { transform: scale(1.03); }
+  dialog#viewer { padding:0; border:0; background: transparent; max-width: 92vw; max-height: 92vh; }
+  dialog#viewer::backdrop { background: rgba(0,0,0,.88); }
+  dialog#viewer img { max-width: 92vw; max-height: 92vh; display:block; border-radius: 4px; }
+
+  /* get the book */
+  .get { display:grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .panel { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 28px; }
+  .panel h3 { margin: 0 0 4px; font-size: 24px; font-weight: 600; }
+  .panel p { color: #cfc8bd; margin: 0 0 20px; }
+  .tips { display:flex; flex-wrap:wrap; gap:10px; margin: 0 0 18px; }
+  .tips a { text-decoration:none; padding: 10px 16px; border-radius: 999px; background: #241e10; color: var(--gold); font-weight: 600; box-shadow: inset 0 0 0 1px #4a3c19; }
+  .tips a:hover { background: var(--gold); color: #1a1406; }
+  .hidden { display:none !important; }
+
+  /* author */
+  .author { display:grid; grid-template-columns: 220px 1fr; gap: 32px; align-items:center; }
+  .author img { width: 100%; border-radius: 10px; box-shadow: 0 0 0 1px #222; }
+  footer { border-top: 1px solid var(--line); padding: 28px 0 48px; color: var(--muted); font-size: 13px; }
+
+  .booknav { display:flex; flex-wrap:wrap; gap: 8px 18px; align-items:center; justify-content:center; padding: 16px 0 0; font-size: 13px; color: var(--muted); letter-spacing:.08em; text-transform: uppercase; }
+  .booknav a { text-decoration:none; color: var(--ink); border-bottom: 1px solid #444; padding-bottom: 2px; text-transform:none; letter-spacing:0; font-size: 15px; }
+  .booknav a:hover { border-color: var(--ink); }
+  .hp { --blood:#c8262c; }
+  .hp h2.big { font-family: "Iowan Old Style", Palatino, Georgia, serif; font-weight: 700; font-style: italic; font-size: clamp(38px, 6vw, 60px); margin: 0 0 4px; line-height: 1.05; }
+  .hp .kicker { font-size: 12px; letter-spacing: .2em; text-transform: uppercase; color: var(--blood); margin-bottom: 10px; font-weight: 700; }
+  .hp .cover { aspect-ratio: 5/8; height:auto; }
+  .g58 img { aspect-ratio: 5/8; }
+  .btn.blood { background: var(--blood); color: #fff; }
+  .muse { --sky:#3fb6e8; }
+  .muse .kicker { color: var(--sky); }
+  .muse h2.big { font-family: "Snell Roundhand", "Savoye LET", "Apple Chancery", cursive; font-style: normal; font-weight: 700; }
+  .muse .cover { aspect-ratio: 0.773; }
+  .g77 img { aspect-ratio: 0.773; }
+  .more { display:grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .book { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 22px; display:grid; grid-template-columns: 130px 1fr; gap: 20px; align-items:start; }
+  .book img { width:100%; height:auto; border-radius: 4px; box-shadow: 0 10px 30px rgba(0,0,0,.6), 0 0 0 1px #222; }
+  .book h3 { margin: 0 0 2px; font-family: "Iowan Old Style", Palatino, Georgia, serif; font-size: 22px; font-weight: 700; }
+  .book .meta { font-size: 13px; color: var(--muted); margin: 0 0 10px; }
+  .book p.d { color: #cfc8bd; margin: 0 0 16px; font-size: 15px; }
+  .book .row { display:flex; flex-wrap:wrap; gap: 8px; }
+  .btn.sm { padding: 10px 16px; font-size: 14px; }
+  @media (max-width: 760px) { .more { grid-template-columns: 1fr; } .book { grid-template-columns: 110px 1fr; } }
+  @media (max-width: 760px) {
+    .hero, .get, .author { grid-template-columns: 1fr; }
+    .hero { padding-top: 32px; gap: 28px; }
+    .cover { max-width: 230px; margin: 0 auto; }
+    .hero > div { text-align: center; } .ctas { justify-content: center; } .blurb { margin-left: auto; margin-right: auto; }
+    .author img { max-width: 220px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <nav class="booknav">Books by Brian Joseph Rill: <a href="#top">Songs from a Monk…</a> <a href="#passionflowers">Homicidal Passionflowers</a> <a href="#muse">The Muse Letter</a> <a href="#more">More books</a> <a href="https://hellorockstar27-del.github.io/sanctuary-screwdriver/">Music: Sanctuary Screwdriver ↗</a><a href="https://www.brianrill.net" target="_blank" rel="noopener">brianrill.net ↗</a> <a href="https://www.soulfishers.net" target="_blank" rel="noopener">soulfishers.net ↗</a></nav>
+
+  <header class="hero" id="top">
+    <img class="cover" src="img/page-1.jpg" alt="Cover of Songs from a Monk… — The Prose & Poetry of Brian Joseph Rill" width="1080" height="1620">
+    <div>
+      <h1 class="script">Songs from a Monk…</h1>
+      <p class="sub">Prose, poetry &amp; illustrations by <b>Brian Joseph Rill</b></p>
+      <p class="blurb">Ninety-four pages of axioms and aphorisms, comedy and tragedy, proverbs, maxims and sun songs, set beside the author's own pen drawings, notebook sketches and photographs of Colorado skies.</p>
+      <div class="ctas">
+        <a class="btn primary" href="#get">Read it free · tip if you like</a>
+        <a class="btn ghost" href="https://www.blurb.com/b/6072820-songs-from-a-monk" target="_blank" rel="noopener">Buy the printed book ↗</a>
+      </div>
+      <p class="fine">Digital edition: PDF, 94 pages, 13 MB · Print edition from Blurb</p>
+    </div>
+  </header>
+
+  <section>
+    <h2 class="script">Contents</h2>
+    <p class="lead">Seven chapters, each opening with a line in the author's hand.</p>
+    <div class="contents">
+      <div class="chap"><div class="n">Chapter 1</div><div class="t script">Axioms</div></div>
+      <div class="chap"><div class="n">Chapter 2</div><div class="t script">Aphorisms</div></div>
+      <div class="chap"><div class="n">Chapter 3</div><div class="t script">Comedy</div></div>
+      <div class="chap"><div class="n">Chapter 4</div><div class="t script">Tragedy</div></div>
+      <div class="chap"><div class="n">Chapter 5</div><div class="t script">Proverbs</div></div>
+      <div class="chap"><div class="n">Chapter 6</div><div class="t script">Maxims</div></div>
+      <div class="chap"><div class="n">Epilog</div><div class="t script">Sun Songs</div></div>
+    </div>
+    <p class="quote script">“Thoughts flow by like flotsam in the storm…”<small>Chapter 1 · Axioms</small></p>
+  </section>
+
+  <section>
+    <h2 class="script">A look inside</h2>
+    <p class="lead">Tap a page to see it full size.</p>
+    <div class="gallery">
+      <button data-src="img/page-5.jpg"><img src="img/page-5.jpg" alt="Songs from a monk, teardrops of the sage" loading="lazy"></button>
+      <button data-src="img/page-7.jpg"><img src="img/page-7.jpg" alt="The hills of Colorado sky, a heaven thought" loading="lazy"></button>
+      <button data-src="img/page-8.jpg"><img src="img/page-8.jpg" alt="My poetry is not for mortal men" loading="lazy"></button>
+      <button data-src="img/page-13.jpg"><img src="img/page-13.jpg" alt="Notebook pen drawing" loading="lazy"></button>
+      <button data-src="img/page-16.jpg"><img src="img/page-16.jpg" alt="Chapter 2: Aphorisms" loading="lazy"></button>
+      <button data-src="img/page-17.jpg"><img src="img/page-17.jpg" alt="Your face reminds me of my favorite constellation" loading="lazy"></button>
+      <button data-src="img/page-41.jpg"><img src="img/page-41.jpg" alt="Hurricane Sandy 2012" loading="lazy"></button>
+      <button data-src="img/page-77.jpg"><img src="img/page-77.jpg" alt="She sits alone all by herself" loading="lazy"></button>
+    </div>
+  </section>
+
+  <section id="get">
+    <h2 class="script">Get the book</h2>
+    <p class="lead">Read the digital edition for free, or hold the real thing in your hands.</p>
+    <div class="get">
+      <div class="panel">
+        <h3>Digital edition · pay what you want</h3>
+        <p>The full PDF, free to download. If the poems stay with you, a tip of any amount keeps the songs coming.</p>
+        <div class="tips" id="tips">
+          <a href="https://www.paypal.biz/brianrill" target="_blank" rel="noopener">💛 Leave a tip with PayPal ↗</a>
+        </div>
+        <a class="btn primary" href="files/songs-from-a-monk.pdf" download="Songs from a Monk - Brian Joseph Rill.pdf">⬇ Download the PDF</a>
+        <p class="fine">PDF · 94 pages · 13 MB</p>
+      </div>
+      <div class="panel">
+        <h3>Print edition</h3>
+        <p>The full-color printed book, with every illustration and photograph, from Blurb.</p>
+        <a class="btn gold" href="https://www.blurb.com/b/6072820-songs-from-a-monk" target="_blank" rel="noopener">Buy on Blurb ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="hp" id="passionflowers">
+    <div class="hero" style="padding-top:8px">
+      <img class="cover" src="img/hp/page-1.jpg" alt="Cover of Homicidal Passionflowers: The Murder in Carnegie Library, by Brian J. Rill" width="1500" height="2400" loading="lazy">
+      <div>
+        <div class="kicker">Also by Brian J. Rill · True crime</div>
+        <h2 class="big">Homicidal Passionflowers.</h2>
+        <p class="sub">The Murder in Carnegie Library · <b>Second Edition</b></p>
+        <p class="blurb">In 1946, librarian Emily Abernathy was murdered in the basement of the Carnegie library in Bryan, Ohio. A week later a 21-year-old Navy veteran, home from the beaches of Normandy, confessed to his mother. Brian J. Rill retells the true story of the crime, the confession and the trial, and the ghost story that paranormal investigators say still haunts the building.</p>
+        <div class="ctas">
+          <a class="btn primary" href="files/homicidal-passionflowers.pdf" download="Homicidal Passionflowers - Brian J. Rill.pdf">⬇ Download the PDF</a>
+          <a class="btn ghost" href="https://www.paypal.biz/brianrill" target="_blank" rel="noopener">💛 Leave a tip with PayPal ↗</a>
+          <a class="btn blood hidden" id="hp-buy" href="#" target="_blank" rel="noopener">Buy the printed book ↗</a>
+        </div>
+        <p class="fine">PDF · 28 pages · 6 MB · free to read, tip what you like</p>
+      </div>
+    </div>
+    <h3 class="script" style="font-size:30px;font-weight:400;margin:34px 0 6px">A look inside</h3>
+    <p class="lead">Tap a page to see it full size.</p>
+    <div class="gallery g58">
+      <button data-src="img/hp/page-3.jpg"><img src="img/hp/page-3.jpg" alt="Title page, Second Edition" loading="lazy"></button>
+      <button data-src="img/hp/page-4.jpg"><img src="img/hp/page-4.jpg" alt="The Williams County Public Library is home to a great big ghost story" loading="lazy"></button>
+      <button data-src="img/hp/page-10.jpg"><img src="img/hp/page-10.jpg" alt="James Robert Engle and the Williams County Public Library" loading="lazy"></button>
+      <button data-src="img/hp/page-20.jpg"><img src="img/hp/page-20.jpg" alt="The red sands of D-Day" loading="lazy"></button>
+    </div>
+  </section>
+
+  <section class="hp muse" id="muse">
+    <div class="hero" style="padding-top:8px">
+      <img class="cover" src="img/muse/page-1.jpg" alt="Cover of The Muse Letter, May 2017" width="1400" height="1812" loading="lazy">
+      <div>
+        <div class="kicker">Magazine · May 2017</div>
+        <h2 class="big">The Muse Letter</h2>
+        <p class="sub">A photo magazine by <b>Brian Joseph Rill</b> · 44 pages</p>
+        <p class="blurb">A scrapbook of a season with friends: portraits of friends, musicians and local characters, gig posters, scribbled notes, chess games and late-night scenes, all cut and pasted into one big-hearted magazine.</p>
+        <div class="ctas">
+          <a class="btn primary" href="files/the-muse-letter-may-2017.pdf" download="The Muse Letter - May 2017.pdf">⬇ Download the PDF</a>
+          <a class="btn ghost" href="https://www.paypal.biz/brianrill" target="_blank" rel="noopener">💛 Leave a tip with PayPal ↗</a>
+          <a class="btn gold" href="https://www.blurb.com/s/7950598/the-muse-letter" target="_blank" rel="noopener">Buy the printed magazine ↗</a>
+        </div>
+        <p class="fine">PDF · 44 pages · 31 MB · free to read, tip what you like</p>
+      </div>
+    </div>
+    <h3 class="script" style="font-size:30px;font-weight:400;margin:34px 0 6px">A look inside</h3>
+    <p class="lead">Tap a page to see it full size.</p>
+    <div class="gallery g77">
+      <button data-src="img/muse/page-3.jpg"><img src="img/muse/page-3.jpg" alt="The Muse Letter, page 3" loading="lazy"></button>
+      <button data-src="img/muse/page-8.jpg"><img src="img/muse/page-8.jpg" alt="The Muse Letter, page 8" loading="lazy"></button>
+      <button data-src="img/muse/page-22.jpg"><img src="img/muse/page-22.jpg" alt="The Muse Letter, page 22" loading="lazy"></button>
+      <button data-src="img/muse/page-30.jpg"><img src="img/muse/page-30.jpg" alt="The Muse Letter, page 30" loading="lazy"></button>
+    </div>
+  </section>
+
+  <section id="more">
+    <h2 class="script">More books</h2>
+    <p class="lead">Earlier collections, available in print from Blurb.</p>
+    <div class="more">
+      <div class="book">
+        <img src="img/thoughts-in-time-cover.jpg" alt="Cover of Thoughts in time and out of season, by Brian Joseph Rill" width="399" height="612" loading="lazy">
+        <div>
+          <h3>Thoughts in time and out of season.</h3>
+          <p class="meta">A plane ride sun slide · 2010 · 40 pages</p>
+          <p class="d">An epic discovery of prose, written on a vacation to a Mexican island.</p>
+          <div class="row">
+            <a class="btn gold sm" href="https://www.blurb.com/b/1878928-thoughts-in-time-and-out-of-season" target="_blank" rel="noopener">Buy on Blurb ↗</a>
+            <a class="btn ghost sm" href="https://www.paypal.biz/brianrill" target="_blank" rel="noopener">💛 Tip</a>
+          </div>
+        </div>
+      </div>
+      <div class="book">
+        <img src="img/intuitions-cover.jpg" alt="Cover of Intuitions, Auguries & Intervals: Musical language, by Brian Joseph Rill" width="534" height="514" loading="lazy">
+        <div>
+          <h3>Intuitions, Auguries &amp; Intervals</h3>
+          <p class="meta">Musical language · 2009 · 30 pages</p>
+          <p class="d">His first poetry book, self-published in Salida, Colorado: some of his first musings as a young man.</p>
+          <div class="row">
+            <a class="btn gold sm" href="https://www.blurb.com/b/783709-intuitions-auguries-intervals" target="_blank" rel="noopener">Buy on Blurb ↗</a>
+            <a class="btn ghost sm" href="https://www.paypal.biz/brianrill" target="_blank" rel="noopener">💛 Tip</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="author">
+      <img src="img/page-94.jpg" alt="Brian Joseph Rill with his guitar" loading="lazy">
+      <div>
+        <h2 class="script">Brian Joseph Rill</h2>
+        <p class="lead" style="margin-bottom:10px">Author, illustrator, songwriter.</p>
+        <p style="color:#d8d2c8;margin:0 0 16px">Brian Joseph Rill is a Colorado songwriter, poet and illustrator. A BMI composer and the leader of Brian Rill &amp; The Soulfishers, he writes the way he plays: by ear, by heart, and a little sideways. His books range from the poems and pen drawings of <i>Songs from a Monk…</i> to the true-crime haunting of <i>Homicidal Passionflowers</i>.</p>
+        <a class="btn ghost sm" href="https://hellorockstar27-del.github.io/sanctuary-screwdriver/" target="_blank" rel="noopener">🎬 Watch the “Sanctuary Screwdriver” music video previs ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p style="margin:0 0 10px;font-size:14px"><a href="https://www.brianrill.net" target="_blank" rel="noopener" style="color:var(--ink)">www.brianrill.net</a> · <a href="https://www.soulfishers.net" target="_blank" rel="noopener" style="color:var(--ink)">www.soulfishers.net</a> · <a href="https://hellorockstar27-del.github.io/sanctuary-screwdriver/" style="color:var(--ink)">Sanctuary Screwdriver previs</a></p>
+    © 2014 Brian Joseph Rill. All poems &amp; illustrations by Brian J. Rill. Cover &amp; inside cover photos © Crippled Angle Photography · Back cover photo © Tim Brown Photography.<br>
+    <i>Homicidal Passionflowers</i>, Second Edition © Brian J. Rill.<br>
+    <i>The Muse Letter</i>, May 2017 © Brian Joseph Rill.<br>
+    The free PDFs are for personal reading; please don't resell them.
+  </footer>
+</main>
+
+<dialog id="viewer"><img alt=""></dialog>
+
+<script>
+  // ---- Homicidal Passionflowers print link: paste it here to show the "Buy the printed book" button.
+  const HP_BUY = "https://www.blurb.com/hub/buy/10904729/homicidal-passionflowers";
+  if (HP_BUY) { const b = document.getElementById("hp-buy"); b.href = HP_BUY; b.classList.remove("hidden"); }
+  // page viewer
+  const dlg = document.getElementById("viewer"), big = dlg.querySelector("img");
+  document.querySelectorAll(".gallery button").forEach(b => b.addEventListener("click", () => { big.src = b.dataset.src; big.alt = b.querySelector("img").alt; dlg.showModal(); }));
+  dlg.addEventListener("click", () => dlg.close());
+</script>
+</body>
+</html>
